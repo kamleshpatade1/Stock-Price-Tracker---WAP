@@ -3,18 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stock Price Tracker </title>
+    <title>Stock Price Tracker</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <div class="container">
-        <h1>Stock Price Tracker</h1>
+        <div class="top-bar">
+            <h1>Stock Price Tracker</h1>
+            <button id="toggleMode">🌙 Dark Mode</button>
+        </div>
+
         <p class="subtitle">Search any stock symbol to get live stock details</p>
 
         <div class="search-box">
             <input type="text" id="stockInput" placeholder="Enter stock symbol (e.g. IBM)">
             <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="actions">
+            <button id="sortPriceBtn">Sort by Price</button>
+            <button id="sortNameBtn">Sort by Name</button>
+            <button id="gainersBtn">Gainers</button>
+            <button id="losersBtn">Losers</button>
+            <button id="favBtn">Favorites</button>
         </div>
 
         <div id="result"></div>
