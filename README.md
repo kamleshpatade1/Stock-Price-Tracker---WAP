@@ -72,8 +72,8 @@ This project uses the **Twelve Data API** to fetch real-time stock market data.
 ## 📅 Milestone Plan
 
 * ✅ Milestone 1: Project setup and planning
-* 🔄 Milestone 2: API integration (Completed)
-* ⏳ Milestone 3: Core features (sorting, filtering, favorites)
+* ✅ Milestone 2: API integration (Completed)
+* ✅ Milestone 3: Core features (sorting, filtering, favorites)
 * ⏳ Milestone 4: Final deployment
 
 ---
@@ -83,7 +83,7 @@ This project uses the **Twelve Data API** to fetch real-time stock market data.
 * ✅ Project idea finalized
 * ✅ API integrated successfully
 * ✅ Basic UI implemented
-* 🔄 Enhancing features and interactivity
+* ✅ Enhancing features and interactivity
 * ⏳ Advanced features in progress
 
 ---
