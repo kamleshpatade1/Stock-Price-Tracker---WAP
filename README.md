@@ -2,7 +2,7 @@
 
 ## 🔰 Project Overview
 
-Stock Price Tracker is a web application that allows users to search and track stock prices in real time using a public API. It fetches live market data and displays important details such as stock price, price change, and percentage change in a clean and user-friendly interface.
+Stock Price Tracker is a web application that allows users to search and track stock prices in real time using a public API. It fetches live market data and displays key information such as stock price, open, high, low, price change, and percentage change in a clean and responsive interface.
 
 ---
 
@@ -13,6 +13,7 @@ The objective of this project is to demonstrate core JavaScript concepts, includ
 * API integration using Fetch API
 * DOM manipulation
 * Handling asynchronous operations
+* Use of Array Higher-Order Functions (map, filter, sort)
 * Building responsive user interfaces
 
 ---
@@ -28,17 +29,15 @@ This project uses the **Twelve Data API** to fetch real-time stock market data.
 ### ✅ Implemented Features
 
 * 🔍 Search stocks by symbol (e.g. TCS, RELIANCE)
-* 📊 Display stock price details (Open, High, Low, Close)
+* 📊 Display stock details (Price, Open, High, Low, Change, % Change)
 * ⚡ Real-time API data fetching
-* 🎨 Clean and responsive UI
-
-### 🔄 Upcoming Features
-
-* 📈 Display price change and percentage change
-* 🔄 Sort stocks based on price or name
-* 🎯 Filter stocks based on gain or loss
-* ❤️ Favorite stocks using local storage
-* 🌙 Dark mode / light mode toggle
+* 🔄 Sort stocks by price and name
+* 🎯 Filter stocks (Gainers / Losers)
+* ❤️ Add and remove favorite stocks (stored in localStorage)
+* 📂 View favorite stocks separately
+* 🌙 Dark mode / Light mode toggle
+* 📱 Fully responsive UI
+* ⌨️ Search using Enter key
 
 ---
 
@@ -56,7 +55,7 @@ This project uses the **Twelve Data API** to fetch real-time stock market data.
 2. Open the project folder
 3. Open `index.html` in any browser
 4. Enter a stock symbol (e.g. TCS)
-5. Click the search button to view stock details
+5. Click search or press Enter
 
 ---
 
@@ -69,45 +68,45 @@ This project uses the **Twelve Data API** to fetch real-time stock market data.
 
 ---
 
-## 📅 Milestone Plan
+## 📅 Milestone Status
 
 * ✅ Milestone 1: Project setup and planning
-* ✅ Milestone 2: API integration (Completed)
-* ✅ Milestone 3: Core features (sorting, filtering, favorites)
-* ⏳ Milestone 4: Final deployment
+* ✅ Milestone 2: API integration
+* ✅ Milestone 3: Core features (sorting, filtering, favorites, dark mode)
+* ✅ Milestone 4: Final implementation completed
 
 ---
 
-## 📊 Current Project Status
+## 📊 Current Status
 
-* ✅ Project idea finalized
-* ✅ API integrated successfully
-* ✅ Basic UI implemented
-* ✅ Enhancing features and interactivity
-* ⏳ Advanced features in progress
+* ✅ Fully functional application
+* ✅ All core features implemented
+* ✅ UI and responsiveness completed
+* ✅ Ready for deployment
 
 ---
 
 ## ⚠️ Limitations
 
 * API usage depends on Twelve Data plan and request limits
-* Some stock symbols or exchanges may have limited support in the free tier
+* Some stock symbols or exchanges may not be available in the free tier
 
 ---
 
 ## 🚀 Future Improvements
 
-* Add search suggestions (debouncing)
-* Improve UI with animations and better UX
-* Add loading indicators and error states
+* Add debouncing for search input
+* Add loading spinner animation
+* Improve UI/UX with better design
 * Deploy using GitHub Pages
 
 ---
 
 ## 📌 Note
 
-This project is being developed as part of a milestone-based evaluation. Additional features and improvements will be implemented in future updates.
+This project was developed as part of a milestone-based evaluation and demonstrates practical implementation of JavaScript concepts and real-world API integration.
 
 ---
 
-⭐ *This project demonstrates practical implementation of JavaScript concepts and real-world API integration.*
+⭐ *This project showcases skills in API integration, DOM manipulation, and modern JavaScript development.*
+----- BY KAMLESH PATADE
